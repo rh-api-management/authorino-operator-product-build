@@ -266,7 +266,7 @@ spec:
                       - /manager
                     env:
                       - name: RELATED_IMAGE_AUTHORINO
-                        value: registry.stage.redhat.io/rhcl-1/authorino-rhel9@sha256:a5b71bed1200653008b4a8c1499c8a4261243c842b9ade58954de7520cbfbf22
+                        value: registry.stage.redhat.io/rhcl-1/authorino-rhel9@sha256:15905a675465b7bc4751d7efba87a633c568c1cb45d2e12c9db354a0a17093ff
                     image: registry.stage.redhat.io/rhcl-1/authorino-rhel9-operator@sha256:a8a0cc3b9efce7db2a1240494a5c22a983d2ce7e683a5622cc87926bc32681c9
                     livenessProbe:
                       httpGet:
@@ -370,6 +370,6 @@ spec:
   provider:
     name: Red Hat
   relatedImages:
-    - image: registry.stage.redhat.io/rhcl-1/authorino-rhel9@sha256:a5b71bed1200653008b4a8c1499c8a4261243c842b9ade58954de7520cbfbf22
+    - image: registry.stage.redhat.io/rhcl-1/authorino-rhel9@sha256:15905a675465b7bc4751d7efba87a633c568c1cb45d2e12c9db354a0a17093ff
       name: authorino
   version: 1.4.5
