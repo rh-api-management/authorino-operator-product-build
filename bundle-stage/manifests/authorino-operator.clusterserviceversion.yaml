@@ -54,7 +54,7 @@ metadata:
       ]
     capabilities: Basic Install
     categories: Integration & Delivery
-    containerImage: registry.stage.redhat.io/rhcl-1/authorino-rhel9-operator@sha256:a8a0cc3b9efce7db2a1240494a5c22a983d2ce7e683a5622cc87926bc32681c9
+    containerImage: registry.stage.redhat.io/rhcl-1/authorino-rhel9-operator@sha256:27aaa60bd2baf24e42cd4368cea427a4af0bb8849f1c17a248d79fdfdb80c97d
     createdAt: "2026-11-25T15:12:30Z"
     operators.operatorframework.io/builder: operator-sdk-v1.32.0
     operators.operatorframework.io/project_layout: go.kubebuilder.io/v3
@@ -267,7 +267,7 @@ spec:
                     env:
                       - name: RELATED_IMAGE_AUTHORINO
                         value: registry.stage.redhat.io/rhcl-1/authorino-rhel9@sha256:15905a675465b7bc4751d7efba87a633c568c1cb45d2e12c9db354a0a17093ff
-                    image: registry.stage.redhat.io/rhcl-1/authorino-rhel9-operator@sha256:a8a0cc3b9efce7db2a1240494a5c22a983d2ce7e683a5622cc87926bc32681c9
+                    image: registry.stage.redhat.io/rhcl-1/authorino-rhel9-operator@sha256:27aaa60bd2baf24e42cd4368cea427a4af0bb8849f1c17a248d79fdfdb80c97d
                     livenessProbe:
                       httpGet:
                         path: /healthz
