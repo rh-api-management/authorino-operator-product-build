@@ -1,3 +1,3 @@
 # Image pullspec for Authorino Operator bundle
 # This file is updated automatically by Konflux
-image: quay.io/redhat-user-workloads/api-management-tenant/rhcl-1-3-authorino@sha256:12d4124119bc6c84f809a875712d92f8664fcb063c4cc59e2ece7d348b215608
+image: quay.io/redhat-user-workloads/api-management-tenant/rhcl-1-3-authorino@sha256:9176669d75cb712bd790d3b3deda2516dc3ae6adb40e37e1e7f7c420d65d4a07
